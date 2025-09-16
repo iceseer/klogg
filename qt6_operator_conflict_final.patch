@@ -1,0 +1,18 @@
+--- klogg-22.06/src/logging/include/log.h.orig	2025-09-16 13:36:18.123385478 +0300
++++ klogg-22.06/src/logging/include/log.h	2025-09-16 13:35:03.651560894 +0300
+@@ -45,6 +45,7 @@
+ bool needLogging( QtMsgType type );
+ } // namespace logging
+ 
++#if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
+ template <typename T>
+ QDebug operator<<( QDebug dbg, const std::optional<T>& opt )
+ {
+@@ -53,6 +54,7 @@
+ 
+     return dbg;
+ }
++#endif
+ 
+ inline QDebug operator<<( QDebug dbg, const std::chrono::microseconds& duration )
+ {

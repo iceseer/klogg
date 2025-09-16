@@ -1,0 +1,77 @@
+diff -ruN '--exclude=.git' maddy-orig/include/maddy/blockparser.h maddy-patched/include/maddy/blockparser.h
+--- maddy-orig/include/maddy/blockparser.h	2025-09-16 13:15:55.700650033 +0300
++++ maddy-patched/include/maddy/blockparser.h	2025-09-16 13:21:15.139408341 +0300
+@@ -12,6 +12,7 @@
+ // windows compatibility includes
+ #include <cctype>
+ #include <algorithm>
++#include <cstdint>
+ 
+ // -----------------------------------------------------------------------------
+ 
+diff -ruN '--exclude=.git' maddy-orig/include/maddy/checklistparser.h maddy-patched/include/maddy/checklistparser.h
+--- maddy-orig/include/maddy/checklistparser.h	2025-09-16 13:16:00.514983096 +0300
++++ maddy-patched/include/maddy/checklistparser.h	2025-09-16 13:21:01.735371239 +0300
+@@ -9,6 +9,7 @@
+ #include <functional>
+ #include <regex>
+ #include <string>
++#include <cstdint>
+ 
+ #include "maddy/blockparser.h"
+ 
+diff -ruN '--exclude=.git' maddy-orig/include/maddy/gh_tableparser.h maddy-patched/include/maddy/gh_tableparser.h
+--- maddy-orig/include/maddy/gh_tableparser.h	2025-09-16 13:15:55.700704447 +0300
++++ maddy-patched/include/maddy/gh_tableparser.h	2025-09-16 13:16:46.613638787 +0300
+@@ -9,6 +9,7 @@
+ #include <functional>
+ #include <string>
+ #include <regex>
++#include <cstdint>
+ 
+ #include "maddy/blockparser.h"
+ 
+diff -ruN '--exclude=.git' maddy-orig/include/maddy/headlineparser.h maddy-patched/include/maddy/headlineparser.h
+--- maddy-orig/include/maddy/headlineparser.h	2025-09-16 13:16:00.514983096 +0300
++++ maddy-patched/include/maddy/headlineparser.h	2025-09-16 13:21:15.819410219 +0300
+@@ -9,6 +9,7 @@
+ #include <functional>
+ #include <string>
+ #include <regex>
++#include <cstdint>
+ 
+ #include "maddy/blockparser.h"
+ 
+diff -ruN '--exclude=.git' maddy-orig/include/maddy/orderedlistparser.h maddy-patched/include/maddy/orderedlistparser.h
+--- maddy-orig/include/maddy/orderedlistparser.h	2025-09-16 13:16:00.514983096 +0300
++++ maddy-patched/include/maddy/orderedlistparser.h	2025-09-16 13:21:04.300378350 +0300
+@@ -9,6 +9,7 @@
+ #include <functional>
+ #include <regex>
+ #include <string>
++#include <cstdint>
+ 
+ #include "maddy/blockparser.h"
+ 
+diff -ruN '--exclude=.git' maddy-orig/include/maddy/tableparser.h maddy-patched/include/maddy/tableparser.h
+--- maddy-orig/include/maddy/tableparser.h	2025-09-16 13:15:55.700704447 +0300
++++ maddy-patched/include/maddy/tableparser.h	2025-09-16 13:19:45.209156828 +0300
+@@ -9,6 +9,7 @@
+ #include <functional>
+ #include <string>
+ #include <regex>
++#include <cstdint>
+ 
+ #include "maddy/blockparser.h"
+ 
+diff -ruN '--exclude=.git' maddy-orig/include/maddy/unorderedlistparser.h maddy-patched/include/maddy/unorderedlistparser.h
+--- maddy-orig/include/maddy/unorderedlistparser.h	2025-09-16 13:16:00.514983096 +0300
++++ maddy-patched/include/maddy/unorderedlistparser.h	2025-09-16 13:16:49.478647296 +0300
+@@ -9,6 +9,7 @@
+ #include <functional>
+ #include <regex>
+ #include <string>
++#include <cstdint>
+ 
+ #include "maddy/blockparser.h"
+ 
